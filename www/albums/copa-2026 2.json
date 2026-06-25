@@ -1,0 +1,89 @@
+{
+  "id": "copa-2026",
+"nome": {
+  "pt": "Copa do Mundo 2026",
+  "en": "World Cup 2026",
+  "fr": "Coupe du Monde 2026",
+  "es": "Copa Mundial 2026"
+},
+"tipo": {
+    "pt": "Futebol",
+    "en": "Football",
+    "fr": "Football",
+    "es": "Fútbol"
+  },
+"descricao": {
+  "pt": "O álbum oficial da Copa do Mundo FIFA 2026 possui 980 figurinhas Panini e 12 cromos especiais Coca-Cola (CC), totalizando 992 figurinhas para completar a coleção.",
+  "en": "The official FIFA World Cup 2026 album contains 980 Panini stickers and 12 special Coca-Cola stickers (CC), totaling 992 stickers to complete the collection.",
+  "fr": "L’album officiel de la Coupe du Monde FIFA 2026 contient 980 vignettes Panini et 12 vignettes spéciales Coca-Cola (CC), pour un total de 992 vignettes.",
+  "es": "El álbum oficial de la Copa Mundial FIFA 2026 contiene 980 cromos Panini y 12 cromos especiales Coca-Cola (CC), totalizando 992 cromos."
+},
+  "pais": "Internacional",
+  "ano": 2026,
+  "totalFigurinhas": 992,
+  "figurinhasBase": 980,
+  "figurinhasExtras": 12,
+  "capa": "images/copa2026.jpg",
+  
+"categorias": [
+  {
+  "grupo": {
+    "pt": "Grupo A",
+    "en": "Group A",
+    "fr": "Groupe A",
+    "es": "Grupo A"
+  },
+  "secoes": [
+    {
+      "nome": {
+        "pt": "México",
+        "en": "Mexico",
+        "fr": "Mexique",
+        "es": "México"
+      },
+      "bandeira": "🇲🇽",
+      "sigla": "MEX",
+      "inicio": 1,
+      "fim": 20
+    },
+    {
+      "nome": {
+        "pt": "África do Sul",
+        "en": "South Africa",
+        "fr": "Afrique du Sud",
+        "es": "Sudáfrica"
+      },
+      "bandeira": "🇿🇦",
+      "sigla": "RSA",
+      "inicio": 1,
+      "fim": 20
+    },
+    {
+      "nome": {
+        "pt": "Coréia do Sul",
+        "en": "South Korea",
+        "fr": "Corée du Sud",
+        "es": "Corea del Sur"
+      },
+      "bandeira": "🇰🇷",
+      "sigla": "KOR",
+      "inicio": 1,
+      "fim": 20
+    },
+    {
+      "nome": {
+        "pt": "Rep. Tcheca",
+        "en": "Czech Republic",
+        "fr": "République tchèque",
+        "es": "República Checa"
+      },
+      "bandeira": "🇨🇿",
+      "sigla": "CZE",
+      "inicio": 1,
+      "fim": 20
+    }
+  ]
+}
+  
+]
+}

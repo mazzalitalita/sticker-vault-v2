@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Figurinhas Copa 2026</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#1e90ff" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Figurinhas 2026" />
+</head>
+
+<body>
+  <header>
+    
+    <h1>✨ 🏆 Sticker Vault 🏆 ✨</h1>
+
+    <div class="language-selector">
+      <label for="languageSelect">🌍 Idioma:</label>
+
+      <select id="languageSelect">
+        <option value="pt">🇧🇷 Português</option>
+        <option value="en">🇺🇸 English</option>
+        <option value="fr">🇨🇦 Français</option>
+        <option value="es">🇪🇸 Español</option>
+      </select>
+    </div>
+
+    <div class="album-selector">
+      <label for="albumSelect">Álbum:</label>
+
+      <select id="albumSelect">
+        <option value="copa-2026.json">FIFA 2026</option>
+      </select>
+    </div>
+
+    <section id="albumInfo" class="album-info"></section>
+
+    <div class="stats">
+      <div class="card">
+        <span id="totalPossuidas">0</span>
+        <p>Possuídas</p>
+      </div>
+
+      <div class="card">
+        <span id="faltando">0</span>
+        <p>Faltando</p>
+      </div>
+
+      <div class="card">
+        <span id="repetidas">0</span>
+        <p>Repetidas</p>
+      </div>
+    </div>
+
+    <div class="progress-container">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <p id="progressoTexto"></p>
+
+    <select id="groupFilter" class="group-filter">
+      <option value="todos">Todos os grupos</option>
+    </select>
+
+    <input
+      type="text"
+      id="search"
+      placeholder="Pesquisar por país, código ou grupo..."
+    />
+
+    <div class="toolbar">
+      <button id="toggleFaltantes" class="toolbar-btn">
+        Mostrar só faltantes
+      </button>
+
+      <button id="exportarBtn" class="toolbar-btn">
+        Exportar backup
+      </button>
+
+      <label class="toolbar-btn import-label">
+        Importar backup
+        <input type="file" id="importarInput" accept=".json" hidden />
+      </label>
+    </div>
+
+    <div class="export-panel">
+      <label id="pdfTodasLabel">
+        <input type="radio" name="pdfMode" value="todas" checked />
+        <span>Todas</span>
+      </label>
+
+      <label id="pdfFaltantesLabel">
+        <input type="radio" name="pdfMode" value="faltantes" />
+        <span>Só faltantes</span>
+      </label>
+
+      <label id="pdfRepetidasLabel">
+        <input type="radio" name="pdfMode" value="repetidas" />
+        <span>Só repetidas</span>
+      </label>
+
+      <label id="pdfPossuidasLabel">
+        <input type="radio" name="pdfMode" value="possuidas" />
+        <span>Só possuídas</span>
+      </label>
+
+      <button id="exportarPdfBtn">
+        📄 Exportar PDF
+      </button>
+    </div>
+  </header>
+
+  <section id="page-home" class="app-page active-page">
+
+  <section class="stats-panel">
+    <button id="toggleStats" class="stats-toggle">
+      📊 Ver estatísticas
+    </button>
+
+    <div id="statsContent" class="stats-content hidden"></div>
+  </section>
+
+  </section>
+
+<section id="page-grupos" class="app-page">
+  <div id="groupNav" class="group-nav"></div>
+</section>
+
+<section id="page-buscar" class="app-page">
+  <input
+    type="text"
+    id="searchClone"
+    placeholder="Pesquisar..."
+  />
+</section>
+
+<section id="page-stats" class="app-page">
+  <div id="statsContentClone"></div>
+</section>
+
+<section id="page-config" class="app-page">
+  <div class="settings-card">
+    <h2>⚙️ Configurações</h2>
+
+    <div class="language-selector">
+      <label>🌍 Idioma:</label>
+      <select id="languageSelectClone">
+        <option value="pt">🇧🇷 Português</option>
+        <option value="en">🇺🇸 English</option>
+        <option value="fr">🇨🇦 Français</option>
+        <option value="es">🇪🇸 Español</option>
+      </select>
+    </div>
+  </div>
+</section>
+
+<main id="colecao"></main>
+
+<script src="node_modules/jspdf/dist/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+<nav class="bottom-nav">
+  <button class="bottom-tab active" data-page="home">
+    <span>🏠</span>
+    <small>Home</small>
+  </button>
+
+  <button class="bottom-tab" data-page="grupos">
+    <span>📚</span>
+    <small>Grupos</small>
+  </button>
+
+  <button class="bottom-tab" data-page="buscar">
+    <span>🔍</span>
+    <small>Buscar</small>
+  </button>
+
+  <button class="bottom-tab" data-page="stats">
+    <span>📊</span>
+    <small>Stats</small>
+  </button>
+
+  <button class="bottom-tab" data-page="config">
+    <span>⚙️</span>
+    <small>Config</small>
+  </button>
+</nav>
+
+  <script src="node_modules/jspdf/dist/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
