@@ -33,12 +33,19 @@
 
   --special-bg: linear-gradient(145deg, #fff7d6, #ffe9a8);
   --special-border: #d4af37;
+  --special-duplicate-bg: linear-gradient(145deg, #ffe7a3, #ffc94d);
+  --special-duplicate-border: #d99100;
 
-  --team-bg: linear-gradient(145deg, #e8f0ff, #dbe8ff);
-  --team-border: #004aad;
+  --team-bg: linear-gradient(145deg, #efe7ff, #dcc8ff);
+  --team-border: #8b5cf6;
+  --team-duplicate-bg: linear-gradient(145deg, #dcc8ff, #b794f4);
+  --team-duplicate-border: #6d28d9;
 
-  --coke-bg: linear-gradient(145deg, #ffeaea, #ffd6d6);
-  --coke-border: #e53935;
+  --coke-bg: linear-gradient(145deg, #ffe3e3, #ffc2c2);
+  --coke-border: #d94b4b;
+  --coke-duplicate-bg: linear-gradient(145deg, #ffb3b3, #ff8d8d);
+  --coke-duplicate-border: #b42318;
+
 }
 
 * {
@@ -224,44 +231,61 @@ h1 {
   border-color: var(--duplicate-border);
 }
 
-/* ESPECIAL: borda dourada sempre, fundo cinza quando não tenho */
-.figurinha.especial {
+.figurinha.especial.nao-tenho {
+  background: var(--missing-bg);
   border: 2px solid var(--special-border);
-  background: var(--missing-bg);
+  box-shadow: 0 4px 12px rgba(212, 175, 55, .10);
 }
 
-/* EQUIPE: borda azul sempre, fundo cinza quando não tenho */
-.figurinha.equipe {
-  border: 2px solid var(--team-border);
-  background: var(--missing-bg);
-}
-
-/* COCA-COLA: borda vermelha sempre, fundo cinza quando não tenho */
-.figurinha.coca {
-  border: 2px solid var(--coke-border);
-  background: var(--missing-bg);
-}
-
-/* Especial ganha preenchimento dourado só quando tenho/repetida */
-.figurinha.especial.tenho,
-.figurinha.especial.repetida {
+.figurinha.especial.tenho {
+  border: 2px solid var(--special-border);
   background: var(--special-bg);
   box-shadow: 0 0 14px rgba(212, 175, 55, .25);
 }
 
-/* Equipe ganha preenchimento azul só quando tenho/repetida */
-.figurinha.equipe.tenho,
-.figurinha.equipe.repetida {
-  background: var(--team-bg);
-  box-shadow: 0 0 12px rgba(0, 74, 173, .18);
+.figurinha.especial.repetida {
+  border: 2px solid var(--special-duplicate-border);
+  background: var(--special-duplicate-bg);
+  box-shadow: 0 0 16px rgba(217, 145, 0, .28);
 }
 
-/* Coca-Cola ganha preenchimento vermelho só quando tenho/repetida */
-.figurinha.coca.tenho,
-.figurinha.coca.repetida {
-  background: var(--coke-bg);
-  box-shadow: 0 0 12px rgba(229, 57, 53, .20);
+.figurinha.equipe.nao-tenho {
+  background: var(--missing-bg);
+  border: 2px solid var(--team-border);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, .10);
 }
+
+.figurinha.equipe.tenho {
+  border: 2px solid var(--team-border);
+  background: var(--team-bg);
+  box-shadow: 0 0 12px rgba(139, 92, 246, .18);
+}
+
+.figurinha.equipe.repetida {
+  border: 2px solid var(--team-duplicate-border);
+  background: var(--team-duplicate-bg);
+  box-shadow: 0 0 14px rgba(109, 40, 217, .22);
+}
+
+/* COCA-COLA: borda vermelha sempre, fundo cinza quando não tenho */
+.figurinha.coca.nao-tenho {
+  background: var(--missing-bg);
+  border: 2px solid var(--coke-border);
+  box-shadow: 0 4px 12px rgba(217, 75, 75, .10);
+}
+
+.figurinha.coca.tenho {
+  border: 2px solid var(--coke-border);
+  background: var(--coke-bg);
+  box-shadow: 0 0 14px rgba(217, 75, 75, .22);
+}
+
+.figurinha.coca.repetida {
+  border: 2px solid var(--coke-duplicate-border);
+  background: var(--coke-duplicate-bg);
+  box-shadow: 0 0 16px rgba(180, 35, 24, .28);
+}
+
 
 .codigo {
   font-weight: bold;
@@ -818,12 +842,19 @@ h1 {
 
     --special-bg: linear-gradient(145deg, #3b3210, #57470d);
     --special-border: #d4af37;
+    --special-duplicate-bg: linear-gradient(145deg, #6a4d00, #8b6508);
+    --special-duplicate-border: #f2b635;
 
-    --team-bg: linear-gradient(145deg, #12264a, #173a73);
-    --team-border: #4d8dff;
+    --team-bg: linear-gradient(145deg, #2a1f45, #3d2a63);
+    --team-border: #8b5cf6;
+    --team-duplicate-bg: linear-gradient(145deg, #4a2f7a, #6b46c1);
+    --team-duplicate-border: #b794f4;
 
-    --coke-bg: linear-gradient(145deg, #3a1515, #5a1d1d);
-    --coke-border: #ff5a55;
+    --coke-bg: linear-gradient(145deg, #4a1f1f, #6e2a2a);
+    --coke-border: #e35d5d;
+    --coke-duplicate-bg: linear-gradient(145deg, #7f1d1d, #b91c1c);
+    --coke-duplicate-border: #ff8b8b;
+
   }
 
   body {

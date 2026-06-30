@@ -735,7 +735,6 @@ async function carregarAlbum() {
     estrutura = albumAtual.categorias;
     preencherFiltroGrupos();
     renderizarNavbarGrupos();
-    
     atualizarTextosInterface();
     renderizar();
   } catch (erro) {
