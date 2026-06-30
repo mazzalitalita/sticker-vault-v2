@@ -459,7 +459,7 @@ function renderizarEstatisticas() {
       totalGrupo === 0 ? 0 : Math.round((possuidasGrupo / totalGrupo) * 100);
 
     html += `
-      <details class="stats-group" open>
+      <details class="stats-group">
         <summary>⚽ ${nomeGrupo} — ${possuidasGrupo}/${totalGrupo} (${porcentagemGrupo}%)</summary>
         <div class="stats-bar-bg group-progress">
           <div class="stats-bar-fill" style="width: ${porcentagemGrupo}%"></div>
